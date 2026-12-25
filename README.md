@@ -50,8 +50,8 @@ The matrix has one row per feature and one column per sample.
 The package is not in the General registry. You can install it in either of two ways:
 
 ```julia
-# 1. by URL and tag, with no registry (Julia 1.11+ `[sources]`, or directly):
-using Pkg; Pkg.add(url = "https://github.com/hyperpolymath/ExactCounts.jl", rev = "v0.1.0")
+# 1. by URL, with no registry (no version tag exists yet, so this takes `main`):
+using Pkg; Pkg.add(url = "https://github.com/hyperpolymath/ExactCounts.jl")
 
 # 2. through the hyperpolymath registry:
 using Pkg
